@@ -1,0 +1,14 @@
+{
+    "baseURL": "https://www.saucedemo.com/",
+    "credentials": {
+        "standard": {
+            "username": "standard_user",
+            "password": "secret_sauce"
+        }
+    },
+    "checkout": {
+        "firstName": "Anan",
+        "lastName": "Aiman",
+        "postalCode": "12345"
+    }
+}
